@@ -5,7 +5,7 @@ import type { Review } from "../types";
 export const movie: Movie[] = [
   {
     id: 1,
-    name: "HarryPotter",
+    name: "해리포터",
     genre: "Fantasy",
     agerating: "AllAges",
     status: "NoLongerShowing",
