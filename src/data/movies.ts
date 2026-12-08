@@ -33,13 +33,10 @@ export const movie: Movie[] = [
   },
 ];
 
-export const member: CastMember[] = [
-  {
-    movieid: 1,
-    maincast: "해리포터, 말포이, 헤르미온느",
-    supportingcast: "김영희, 김철수",
-    director: "최감독",
-  },
+export const members: CastMember[] = [
+  { actor: "김해리", role: "해리포터" },
+  { actor: "이온느", role: "헤르미온느" },
+  { actor: "최포이", role: "말포이" },
 ];
 
 export const review: Review[] = [

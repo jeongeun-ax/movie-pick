@@ -1,28 +1,48 @@
 import Header from "./components/Header";
+import CastList from "./components/CastList";
+import MovieInfo from "./components/MovieInfo";
+import { members } from "./data/movies";
 
 function App() {
   return (
     <main>
-      <div className="min-h-screen bg-stone-100 text-stone-800">
-        {/* 상단 헤더: 가게 이름과 페이지 제목 */}
-        <Header />
+      <div className="min-h-screen bg-gray-950 text-white">
+        <header className="bg-blue-950 px-6 py-5 text-white">
+          <Header />
+        </header>
 
-        {/* 본문: 큰 화면(lg)에서는 3칸 그리드 */}
-        <main className="mx-auto grid max-w-5xl gap-6 p-6 lg:grid-cols-3">
-          {/* 왼쪽 2칸: 메뉴 영역 (검색창·로딩 문구는 나중에 section 위에 들어옵니다) */}
-          <div className="lg:col-span-2">
-            {/* 메뉴 카드 목록: 작은 화면 1열, sm(640px~) 2열 */}
-            <section className="grid gap-4 sm:grid-cols-2">
-              {/* 메뉴 카드 1장 */}
+        {/* 영화 정보*/}
+        <main className="mx-auto gap-6 p-6">
+          <MovieInfo />
+          {/* 줄거리 */}
+          <div className="mx-auto flex flex-col gap-6 p-6 ">
+            <section className="flex flex-col gap-1">
+              <h2 className="text-xl font-bold">📖 줄거리</h2>
+            </section>
+            <section className="flex flex-col gap-1">
+              <p>
+                《해리 포터》 시리즈는 어둠의 마법사 볼드모트의 공격에서
+                살아남은 소년 해리 포터가 마법학교 호그와트에 입학해 친구들과
+                성장하며, 다시 세력을 키우는 볼드모트와 맞서 싸우는 판타지
+                대서사시입니다.
+              </p>
             </section>
           </div>
-
-          {/* 오른쪽 1칸: 장바구니 */}
-          <aside className="h-fit rounded-2xl bg-white p-5 shadow-sm">
-            <h2 className="text-lg font-bold">장바구니</h2>
-            {/* 빈 장바구니 안내 */}
-            <p className="mt-2 text-stone-500">메뉴를 담아 보세요.</p>
-          </aside>
+          {/* 등장 인물*/}
+          <div className="flex flex-col gap-6 p-6">
+            <section className="flex flex-col gap-1">
+              <h2 className="text-xl font-bold">🥷 등장인물</h2>
+              <div className="grid grid-cols-3 gap-2">
+                {members.map((member) => (
+                  <CastList key={member.actor} member={member} />
+                ))}
+              </div>
+            </section>
+          </div>
+          {/* 리뷰 */}
+          <div className="lg:col-span-3"></div>
+          {/* 함께보면 좋을 영화  */}
+          <div className="lg:col-span-3"></div>
         </main>
       </div>
     </main>

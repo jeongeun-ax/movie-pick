@@ -13,10 +13,8 @@ export type Movie = {
 };
 
 export type CastMember = {
-  movieid: number;
-  maincast: string;
-  supportingcast: string;
-  director: string;
+  actor: string;
+  role: string;
 };
 
 export type Review = {
