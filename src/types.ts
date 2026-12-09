@@ -18,8 +18,7 @@ export type CastMember = {
 };
 
 export type Review = {
-  movieid: number;
-  reviewscore: number;
+  reviewscore: string;
   content: string;
-  id: string;
+  nickname: string;
 };

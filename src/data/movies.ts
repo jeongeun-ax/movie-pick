@@ -34,23 +34,25 @@ export const movie: Movie[] = [
 ];
 
 export const members: CastMember[] = [
-  { actor: "김해리", role: "해리포터" },
-  { actor: "이온느", role: "헤르미온느" },
-  { actor: "최포이", role: "말포이" },
+  { actor: "김수현", role: "Herry Potter" },
+  { actor: "이수지", role: "Hermione Granger" },
+  { actor: "김영광", role: "Draco Malfoy" },
 ];
 
-export const review: Review[] = [
-  { movieid: 1, reviewscore: 4.8, content: "세계적인 명작이다.", id: "김포이" },
+export const reviews: Review[] = [
   {
-    movieid: 1,
-    reviewscore: 5.0,
-    content: "3번째 보는 중인데, 볼 때마다 감동적임",
-    id: "해리포터누나",
+    reviewscore: "★ ★ ★ ★ ★ ",
+    content: "세계적인 명작이다.",
+    nickname: "해리포터덕후",
   },
   {
-    movieid: 1,
-    reviewscore: 3.2,
-    content: "줄거리가 뻔하고, 전편이 훨씬 재밌음",
-    id: "프로악플러",
+    reviewscore: "★ ★ ★ ★ ☆",
+    content: "설정이 탄탄하고 결말이 깔끔해요.",
+    nickname: "릴리엄마가",
+  },
+  {
+    reviewscore: "★ ★ ★ ★ ☆",
+    content: "마지막 10분동안 숨도 못 쉬었어요.",
+    nickname: "영화좋아",
   },
 ];
