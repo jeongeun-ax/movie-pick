@@ -4,6 +4,7 @@ import MovieInfo from "./components/MovieInfo";
 import { members, reviews } from "./data/movies";
 import Synopsis from "./components/Synopsis";
 import ReviewList from "./components/ReviewList";
+import RecommendedMovie from "./components/RecommendedMovie";
 
 function App() {
   return (
@@ -25,11 +26,13 @@ function App() {
             <CastList members={members} />
           </div>
           {/* 리뷰 */}
-          <div className="flex felx-col p-5">
+          <div className="flex flex-col p-5">
             <ReviewList reviews={reviews} />
           </div>
           {/* 함께보면 좋을 영화  */}
-          <div className="lg:col-span-3"></div>
+          <aside className="flex flex-col p-5">
+            <RecommendedMovie />
+          </aside>
         </main>
       </div>
     </main>

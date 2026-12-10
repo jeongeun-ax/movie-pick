@@ -5,7 +5,7 @@ export default function MovieInfo() {
         <img
           src="/해리포터 포스터.jpg"
           alt="영화 포스터"
-          className="width=100 rounded-xl shadow-md"
+          className="w-full rounded-xl shadow-md"
         />
       </section>
 

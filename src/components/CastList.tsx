@@ -15,9 +15,9 @@ export default function CastList({ members }: Props) {
           {members.map((member) => (
             <article
               key={member.actor}
-              className="rounded-t-xl bg-blue-950 p-4 shadow-2xl"
+              className="rounded-t-xl bg-white border-b-blue-400 p-4 shadow-xs"
             >
-              <div className="font-bold pb-1 text-white">{member.actor}</div>
+              <div className="font-bold pb-1 text-black">{member.actor}</div>
               <div className="text-stone-400 text-sm">{member.role}</div>
             </article>
           ))}

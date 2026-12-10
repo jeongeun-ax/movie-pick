@@ -15,12 +15,12 @@ export default function ReviewList({ reviews }: Props) {
           {reviews.map((review) => (
             <article
               key={review.reviewscore}
-              className="rounded-xl bg-blue-950 p-2 shadow-2xl"
+              className="rounded-xl bg-white border-b-blue-200 p-2 shadow-xs"
             >
               <div className="text-amber-400 text-sm pb-1">
                 {review.reviewscore}
               </div>
-              <div className="text-white text-sm pb-1">{review.content}</div>
+              <div className="text-black text-sm pb-1">{review.content}</div>
               <div className="text-stone-400 text-xs">{review.nickname}</div>
             </article>
           ))}
