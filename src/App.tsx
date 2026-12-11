@@ -1,10 +1,10 @@
 import Header from "./components/Header";
 import CastList from "./components/CastList";
 import MovieInfo from "./components/MovieInfo";
-import { members, reviews } from "./data/movies";
+import { members, movielist, reviews } from "./data/movies";
 import Synopsis from "./components/Synopsis";
 import ReviewList from "./components/ReviewList";
-import RecommendedMovie from "./components/RecommendedMovie";
+import MovieCard from "./components/RecommendedMovie";
 
 function App() {
   return (
@@ -29,10 +29,11 @@ function App() {
           <div className="flex flex-col p-5">
             <ReviewList reviews={reviews} />
           </div>
-          {/* 함께보면 좋을 영화  */}
-          <aside className="flex flex-col p-5">
-            <RecommendedMovie />
-          </aside>
+
+          {/* 추천 영화 */}
+          <div className="flex flex-col p-5">
+            <MovieCard movielist={movielist} />
+          </div>
         </main>
       </div>
     </main>

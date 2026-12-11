@@ -26,3 +26,18 @@ export type Review = {
   content: string;
   nickname: string;
 };
+
+export type ReviewInput = {
+  nickname: string;
+  starscore: number;
+  context: string;
+};
+
+export type MovieList = {
+  movieid: number;
+  movieposter: string;
+  moviename: string;
+  moviescore: number;
+  moviegenre: Genre;
+  movietime: string;
+};
